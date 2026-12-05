@@ -11,7 +11,7 @@ A key-aware fretboard reference for guitarists. Sits next to you during practice
 laptop or iPad on a music stand — and answers questions like _"which notes do I target
 soloing over ii in G in position 3?"_ fast enough not to interrupt your flow.
 
-Fretlab is a **reference tool, not a tutorial.** It is aimed at intermediate and
+Fretlab Studio is a **reference tool, not a tutorial.** It is aimed at intermediate and
 advanced players who already know what they want to practice and need a clean visual
 lookup.
 
@@ -19,11 +19,11 @@ lookup.
 
 ## About
 
-Fretlab visualizes music theory directly on the guitar neck. Pick a key, pick a chord,
-pick one or more CAGED positions, and the relevant notes light up in interval colors
-(root / 3rd / 5th / 7th) against a faint scale background. A header-level mode selector
-extends practice to the seven parallel modes — switching to Dorian, Lydian, Phrygian,
-etc. re-anchors every view to the modal scale.
+Fretlab Studio visualizes music theory directly on the guitar neck. Pick a key, pick a
+chord, pick one or more CAGED positions, and the relevant notes light up in interval
+colors (root / 3rd / 5th / 7th) against a faint scale background. A header-level mode
+selector extends practice to the seven parallel modes — switching to Dorian, Lydian,
+Phrygian, etc. re-anchors every view to the modal scale.
 
 The whole interface is designed for **fast switching during practice**: instant key,
 mode, chord, and position changes, and consistent coloring across all views (R / 3rd /
@@ -508,5 +508,5 @@ The modal-practice-mode design draws on these sources:
 
 Released under the [MIT License](LICENSE). Copyright © 2026 Felix Zailskas.
 
-Fretlab is free and MIT-licensed. If it saves you time,
+Fretlab Studio is free and MIT-licensed. If it saves you time,
 [a coffee](https://ko-fi.com/felixzailskas) is appreciated but never expected.
