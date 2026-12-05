@@ -5,7 +5,9 @@ import { test, expect } from "@playwright/test";
 test.describe("page loads", () => {
   test("renders header, view tabs, and a fretboard", async ({ page }) => {
     await page.goto("/");
-    await expect(page.getByRole("heading", { name: "Fretlab" })).toBeVisible();
+    await expect(
+      page.getByRole("heading", { level: 1, name: "Fretlab Studio" }),
+    ).toBeVisible();
     await expect(page.getByRole("tab", { name: "Note Map" })).toBeVisible();
     await expect(page.getByRole("tab", { name: "Scale Positions" })).toBeVisible();
     await expect(page.getByRole("tab", { name: "Chord Shapes" })).toBeVisible();
