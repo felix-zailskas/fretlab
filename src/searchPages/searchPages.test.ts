@@ -92,7 +92,7 @@ describe("renderHead", () => {
   it("writes the page's own tags with a query-free canonical", () => {
     const head = renderHead(findPage("/scales/minor-pentatonic/e-shape"));
     expect(head).toContain(
-      "<title>Minor Pentatonic E Shape (Box 1) on Guitar | Fretlab</title>",
+      "<title>Minor Pentatonic E Shape (Box 1) on Guitar | Fretlab Studio</title>",
     );
     expect(head).toContain(
       '<link rel="canonical" href="https://fretlab.studio/scales/minor-pentatonic/e-shape" />',
@@ -106,7 +106,7 @@ describe("renderHead", () => {
   it("escapes markup and keeps the home tags for /", () => {
     const home = renderHead(null);
     expect(home).toContain(
-      "<title>Fretlab: guitar fretboard for scales, chords &amp; modes</title>",
+      "<title>Fretlab Studio: guitar fretboard for scales, chords &amp; modes</title>",
     );
     expect(home).toContain('<link rel="canonical" href="https://fretlab.studio/" />');
     for (const p of SEARCH_PAGES)
@@ -123,5 +123,28 @@ describe("buildSitemap", () => {
       "<loc>https://fretlab.studio/chords/caged/minor/g-shape</loc>",
     );
     expect(xml).toContain("<lastmod>2026-11-16</lastmod>");
+  });
+});
+
+describe("headings and brand", () => {
+  it("writes headings in sentence case", () => {
+    expect(findPage("/scales/minor-pentatonic/e-shape")!.heading).toBe(
+      "Minor pentatonic E shape (box 1)",
+    );
+    expect(findPage("/scales/dorian/a-shape")!.heading).toBe(
+      "Dorian A shape (position 4)",
+    );
+    expect(findPage("/scales/aeolian/all-shapes")!.heading).toBe(
+      "Natural minor scale: all 5 shapes",
+    );
+  });
+
+  it("brands every title that has room with Fretlab Studio", () => {
+    for (const p of SEARCH_PAGES) {
+      expect(p.title, p.path).not.toMatch(/\| Fretlab$/);
+    }
+    expect(
+      SEARCH_PAGES.filter((p) => p.title.endsWith(" | Fretlab Studio")).length,
+    ).toBeGreaterThan(60);
   });
 });

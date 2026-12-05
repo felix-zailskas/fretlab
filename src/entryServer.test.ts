@@ -10,7 +10,7 @@ describe("entry-server render (no browser globals)", () => {
   it("renders the home page with the home head tags", () => {
     expect(typeof window).toBe("undefined");
     const { html, head } = render("/");
-    expect(html).toContain("Fretlab");
+    expect(html).toContain("Fretlab Studio");
     expect(head).toContain('<link rel="canonical" href="https://fretlab.studio/" />');
   });
 
@@ -22,7 +22,7 @@ describe("entry-server render (no browser globals)", () => {
       expect(head, path).toContain(`https://fretlab.studio${path}`);
     }
     const { html } = render("/scales/minor-pentatonic/e-shape");
-    expect(html).toContain("Minor Pentatonic E shape (box 1)");
+    expect(html).toContain("Minor pentatonic E shape (box 1)");
     expect(html).toContain('data-testid="note-marker"');
   });
 });

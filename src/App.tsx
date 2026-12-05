@@ -71,6 +71,7 @@ import { useUrlSync } from "./url/useUrlSync";
 import { findPage } from "./searchPages/pages";
 import { TopicStrip } from "./components/TopicStrip";
 import { RelatedTopics } from "./components/RelatedTopics";
+import { HomeFeatures } from "./components/HomeFeatures";
 
 // Chord Shapes voices only triads in triads mode, so its 7th role is inert.
 // Why the 7th highlight is off, shown on the disabled button.
@@ -601,11 +602,11 @@ function App({ initial: initialProp }: AppProps = {}) {
         <div className="max-w-[90rem] mx-auto flex flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 py-2">
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
             <div className="flex items-center gap-1">
-              <AppName className="text-lg font-bold">Fretlab</AppName>
+              <AppName className="text-lg font-bold">Fretlab Studio</AppName>
               <button
                 onClick={() => setShowAbout(true)}
-                title="About Fretlab"
-                aria-label="About Fretlab"
+                title="About Fretlab Studio"
+                aria-label="About Fretlab Studio"
                 className="relative touch-target p-1.5 pointer-coarse:p-2.5 rounded text-fg-muted hover:text-fg-secondary hover:bg-surface-raised cursor-pointer inline-flex items-center"
               >
                 <svg
@@ -695,7 +696,7 @@ function App({ initial: initialProp }: AppProps = {}) {
           />
         )}
         {renderView()}
-        {topicPage !== null && <RelatedTopics page={topicPage} />}
+        {topicPage !== null ? <RelatedTopics page={topicPage} /> : <HomeFeatures />}
       </main>
       <AboutModal open={showAbout} onClose={() => setShowAbout(false)} />
       {modalState !== null && (

@@ -59,7 +59,7 @@ export function AboutModal({ open, onClose }: AboutModalProps) {
       >
         <div className="flex items-center justify-between px-6 pt-5 pb-4 border-b border-line">
           <h2 id="about-modal-title" className="text-base font-bold">
-            About Fretlab
+            About Fretlab Studio
           </h2>
           <button
             onClick={onClose}

@@ -139,6 +139,12 @@ describe("URL contract v1 — golden URLs (append only)", () => {
     });
   });
 
+  it("seventh-voicing pages open with every inversion selected", () => {
+    expect(parse("/chords/close/7").state.seventhInversions).toEqual(
+      new Set(["root", "first", "second", "third"]),
+    );
+  });
+
   it("/chords/triads/minor/strings-2-3-4 and /chords/caged/major/a-shape", () => {
     expect(parse("/chords/triads/minor/strings-2-3-4").state).toMatchObject({
       view: "chord-shapes",

@@ -536,3 +536,30 @@ describe("App — URL writes can fail", () => {
     expect(screen.getByRole("combobox", { name: "Key" })).toHaveValue("G");
   });
 });
+
+describe("App — home features section", () => {
+  beforeEach(() => {
+    localStorage.clear();
+  });
+
+  it("describes the app and links topic hubs on the home page", () => {
+    render(<App />);
+    const section = screen.getByTestId("home-features");
+    expect(within(section).getByRole("heading", { level: 2 })).toHaveTextContent(
+      "What Fretlab Studio does",
+    );
+    expect(section).toHaveTextContent(/18 preset tunings/);
+    expect(
+      within(section).getByRole("link", { name: /Minor pentatonic: all 5 shapes/ }),
+    ).toHaveAttribute("href", "/scales/minor-pentatonic/all-shapes");
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
+      "Fretlab Studio",
+    );
+  });
+
+  it("leaves it off topic pages, which have their own intro", () => {
+    window.history.replaceState(null, "", "/scales/minor-pentatonic/e-shape");
+    render(<App />);
+    expect(screen.queryByTestId("home-features")).toBeNull();
+  });
+});

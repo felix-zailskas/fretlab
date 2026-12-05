@@ -8,7 +8,7 @@
          app-head markers with each page's own (src/searchPages/renderHead.ts);
          keep this copy in sync with renderHead(null) for the dev server. -->
     <!--app-head-->
-    <title>Fretlab: guitar fretboard for scales, chords &amp; modes</title>
+    <title>Fretlab Studio: guitar fretboard for scales, chords &amp; modes</title>
     <meta
       name="description"
       content="Free key-aware guitar fretboard reference: scales, chord tones, CAGED positions and all seven modes in interval colors. Built for your music stand."
@@ -17,7 +17,7 @@
     <meta property="og:url" content="https://fretlab.studio/" />
     <meta
       property="og:title"
-      content="Fretlab: guitar fretboard for scales, chords &amp; modes"
+      content="Fretlab Studio: guitar fretboard for scales, chords &amp; modes"
     />
     <meta
       property="og:description"
@@ -25,7 +25,7 @@
     />
     <meta
       name="twitter:title"
-      content="Fretlab: guitar fretboard for scales, chords &amp; modes"
+      content="Fretlab Studio: guitar fretboard for scales, chords &amp; modes"
     />
     <meta
       name="twitter:description"
@@ -37,13 +37,13 @@
 
     <!-- Open Graph (link previews on social, messengers, Discord …) -->
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Fretlab" />
+    <meta property="og:site_name" content="Fretlab Studio" />
     <meta property="og:image" content="https://fretlab.studio/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
-      content="The Fretlab Note Map showing C Ionian with Cmaj7 highlighted in interval colors on the guitar neck."
+      content="The Fretlab Studio Note Map showing C Ionian with Cmaj7 highlighted in interval colors on the guitar neck."
     />
 
     <!-- Twitter / X -->
@@ -55,23 +55,43 @@
       {
         "@context": "https://schema.org",
         "@type": "WebApplication",
-        "name": "Fretlab",
+        "name": "Fretlab Studio",
+        "alternateName": "Fretlab",
         "url": "https://fretlab.studio/",
-        "description": "Free key-aware guitar fretboard reference for scales, chord tones, CAGED positions and modes.",
+        "description": "Free, open-source, key-aware guitar fretboard reference: scales, chord tones, CAGED positions, triads, seventh-chord voicings and all seven modes in interval colors.",
         "applicationCategory": "MusicApplication",
         "operatingSystem": "Any (web browser)",
         "browserRequirements": "Requires JavaScript",
         "image": "https://fretlab.studio/og-image.png",
         "isAccessibleForFree": true,
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "sameAs": ["https://github.com/felix-zailskas/fretlab"]
+        "license": "https://opensource.org/licenses/MIT",
+        "featureList": [
+          "Note map of any key across the whole neck, colored by root, 3rd, 5th and 7th",
+          "All seven modes, with each mode's characteristic note marked",
+          "Five CAGED scale positions (E, D, C, A, G) with full or pentatonic scales",
+          "Triad inversions on four string groups",
+          "Close, drop 2, drop 3 and drop 2&4 seventh-chord voicings",
+          "CAGED chord shapes for any chord",
+          "Chord map with diatonic chords, secondary dominants and borrowed chords",
+          "Progression player with metronome, BPM, time signatures and loop",
+          "18 preset tunings plus custom tunings, adjustable fret range up to 24 frets",
+          "Mute individual strings to focus on string groups",
+          "Shareable links to any view"
+        ],
+        "sameAs": [
+          "https://github.com/felix-zailskas/fretlab",
+          "https://ko-fi.com/felixzailskas"
+        ]
       }
     </script>
   </head>
   <body>
     <div id="root"><!--app-html--></div>
     <noscript>
-      <p>Fretlab is interactive: please enable JavaScript to use the fretboard.</p>
+      <p>
+        Fretlab Studio is interactive: please enable JavaScript to use the fretboard.
+      </p>
     </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>

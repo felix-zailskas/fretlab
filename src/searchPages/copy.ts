@@ -69,4 +69,4 @@ export const VOICING_NAMES: Record<VoicingSystem, { title: string; how: string }
 };
 
 export const SITE = "https://fretlab.studio";
-export const BRAND = " | Fretlab";
+export const BRAND = " | Fretlab Studio";

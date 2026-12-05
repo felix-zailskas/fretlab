@@ -1,11 +1,11 @@
-# Fretlab
+# Fretlab Studio
 
 [![CI](https://github.com/felix-zailskas/fretlab/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/felix-zailskas/fretlab/actions/workflows/ci.yml?query=branch%3Amain)
 [![Deploy to GitHub Pages](https://github.com/felix-zailskas/fretlab/actions/workflows/deploy.yml/badge.svg)](https://github.com/felix-zailskas/fretlab/actions/workflows/deploy.yml)
 [![License: MIT](https://img.shields.io/github/license/felix-zailskas/fretlab?cacheSeconds=0)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-buy%20me%20a%20coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/felixzailskas)
 
-**[Try it live →](https://fretlab.studio/)**
+**[Try it live at fretlab.studio →](https://fretlab.studio/)**
 
 A key-aware fretboard reference for guitarists. Sits next to you during practice —
 laptop or iPad on a music stand — and answers questions like _"which notes do I target

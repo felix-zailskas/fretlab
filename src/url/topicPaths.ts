@@ -132,6 +132,8 @@ function buildTopics(): TopicPath[] {
           rowMode: "sevenths",
           voicingStyle: "inversions",
           voicing,
+          // A voicing page shows the whole family: every inversion.
+          seventhInversions: new Set(["root", "first", "second", "third"]),
         },
         defaultKey: "C",
       });

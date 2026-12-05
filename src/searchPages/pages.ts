@@ -37,6 +37,12 @@ export type SearchPage = {
   related: string[];
 };
 
+// "minor pentatonic" → "Minor pentatonic", "Dorian mode" → "Dorian".
+function headingName(slug: string): string {
+  const text = SCALE_NAMES[slug].text.replace(/ mode$/, "");
+  return text.charAt(0).toUpperCase() + text.slice(1);
+}
+
 const SHAPE_ORDER: readonly CagedShape[] = CAGED_POSITIONS.map((p) => p.shape);
 
 function withBrand(title: string): string {
@@ -100,7 +106,7 @@ function scalePage(topic: TopicPath, slug: string, seg: string): SearchPage {
       path: topic.path,
       title: withBrand(`${name.title}: All 5 Shapes on Guitar`),
       description: `All five ${name.text} shapes on guitar, E, D, C, A and G, connected up the neck. Interactive fretboard with roots and intervals in any key. Free.`,
-      heading: `${name.title}: all 5 shapes`,
+      heading: `${headingName(slug)}: all 5 shapes`,
       answer: (key) =>
         `The five ${name.text} shapes, ${unit === "box" ? "boxes" : "positions"} 1 to 5 (E, D, C, A, G), join into one map of the neck. In ${key} the E shape starts with the root on the 6th string at fret ${rootFret(key, def.mode, "E")}. Notes: ${scaleNotes(key, def.mode, def.pentatonic)}.`,
       defaultKey: topic.defaultKey,
@@ -131,7 +137,7 @@ function scalePage(topic: TopicPath, slug: string, seg: string): SearchPage {
     path: topic.path,
     title: withBrand(`${name.title} ${shape} Shape (${label}) on Guitar`),
     description: `The ${name.text} ${shape} shape (${label.toLowerCase()}) on guitar: ${SHAPE_ROOTS[shape].text}. Interactive fretboard with intervals, any key.`,
-    heading: `${name.title.replace(/ Mode$/, "")} ${shape} shape (${label.toLowerCase()})`,
+    heading: `${headingName(slug)} ${shape} shape (${label.toLowerCase()})`,
     answer: (key) =>
       `The ${shape} shape is ${unit} ${n} of the ${name.text}, with the ${SHAPE_ROOTS[shape].text}. In ${key} the root is on the ${SHAPE_ROOTS[shape].string}th string at fret ${rootFret(key, def.mode, shape)}; notes: ${scaleNotes(key, def.mode, def.pentatonic)}.`,
     defaultKey: topic.defaultKey,

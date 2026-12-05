@@ -14,7 +14,7 @@ test("serves a pre-rendered topic page with its own title and intro", async ({
   expect(res.status()).toBe(200);
   const html = await res.text();
   expect(html).toContain(
-    "<title>Minor Pentatonic E Shape (Box 1) on Guitar | Fretlab</title>",
+    "<title>Minor Pentatonic E Shape (Box 1) on Guitar | Fretlab Studio</title>",
   );
   expect(html).toContain('data-testid="topic-strip"');
   expect(html).toContain('data-testid="note-marker"');
@@ -31,7 +31,7 @@ test("opens the topic in the app: Scale Positions, box 1 on, intro visible", asy
   await expect(page.locator(region("P1"))).toHaveAttribute("aria-pressed", "true");
   await expect(page.getByTestId("topic-strip")).toBeVisible();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
-    "Minor Pentatonic E shape (box 1)",
+    "Minor pentatonic E shape (box 1)",
   );
 });
 

@@ -1,0 +1,28 @@
+# Fretlab Studio
+
+> Fretlab Studio (https://fretlab.studio) is a free, open-source web app: a key-aware guitar fretboard reference for intermediate and advanced players. Pick a key and mode, then see scales, chord tones, CAGED positions, triads and seventh-chord voicings on the neck in interval colors (root, 3rd, 5th, 7th). No signup, no ads. Source: https://github.com/felix-zailskas/fretlab (MIT).
+
+Fretlab Studio is not affiliated with other products called Fretlab, FretLab or FretLabs (for example a YouTube practice looper, a luthier CAD tool, a music school or a MIDI fretboard tool).
+
+## Features
+
+- Note Map: every note of the key across the neck, with chord tones of the selected chord highlighted
+- All seven modes (Ionian to Locrian), with each mode's characteristic note marked
+- Scale Positions: the five CAGED positions, numbered E-first (position 1 = E shape, then D, C, A, G); full scale or pentatonic ("box 1" = E shape)
+- Chord Shapes: triad inversions on four string groups; close, drop 2, drop 3 and drop 2&4 seventh voicings; CAGED chord shapes
+- Chord map: diatonic chords, secondary dominants and chords borrowed from the parallel mode
+- Progression player: build a progression, play it with a metronome, BPM, time signatures and loop
+- 18 preset tunings plus custom tunings; fret range up to 24; mute strings to focus on string groups
+- Every view has a shareable URL, e.g. https://fretlab.studio/?view=scales&key=A&mode=dorian&pos=E,D
+
+## Topic pages
+
+- Minor pentatonic, all 5 shapes: https://fretlab.studio/scales/minor-pentatonic/all-shapes
+- Minor pentatonic E shape (box 1): https://fretlab.studio/scales/minor-pentatonic/e-shape
+- Major pentatonic, all 5 shapes: https://fretlab.studio/scales/major-pentatonic/all-shapes
+- Major scale, all 5 shapes: https://fretlab.studio/scales/ionian/all-shapes
+- Dorian mode, all 5 shapes: https://fretlab.studio/scales/dorian/all-shapes
+- Major triads on strings 2-3-4: https://fretlab.studio/chords/triads/major/strings-2-3-4
+- Drop 2 maj7 voicings: https://fretlab.studio/chords/drop-2/maj7
+- Major chord E shape (CAGED): https://fretlab.studio/chords/caged/major/e-shape
+- Every topic page: https://fretlab.studio/sitemap.xml

@@ -2,7 +2,7 @@ import { SITE } from "./copy";
 import type { SearchPage } from "./pages";
 
 const HOME = {
-  title: "Fretlab: guitar fretboard for scales, chords & modes",
+  title: "Fretlab Studio: guitar fretboard for scales, chords & modes",
   description:
     "Free key-aware guitar fretboard reference: scales, chord tones, CAGED positions and all seven modes in interval colors. Built for your music stand.",
   shareDescription:
